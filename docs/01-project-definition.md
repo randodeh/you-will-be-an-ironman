@@ -55,7 +55,7 @@ Using Newton's (2016) Project Definition template. Draft, 16/12/2026.
 - The Strava API is free and its rate limits are fine for one person
 - Garmin keeps syncing to Strava
 - Race results can be collected legally (I'll check robots.txt and the terms, otherwise I'll import them manually)
-- I can spend 2-3 hours a day on this (about 100-130 hours)
+- I can spend 3-4 hours a day on this (about 140-190 hours)
 - I'll only use free and open-source tools
 - I can interview 3 people before Christmas
 

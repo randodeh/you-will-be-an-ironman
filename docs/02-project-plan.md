@@ -6,7 +6,7 @@ Draft, 16/12/2026.
 
 - Agile (Scrum), with 1-week sprints
 - Logs (change, risk and issue) updated at the end of every sprint
-- 2-3 hours a day, about 100-130 hours in total
+- 3-4 hours a day, about 140-190 hours in total
 - Element 1 due 26/01/2027, Element 2 due 02/02/2027
 
 ## Sprints
