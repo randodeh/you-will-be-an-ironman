@@ -1,0 +1,29 @@
+# Course materials: copyrighted, and too large for GitHub
+course-materials/
+
+# Secrets: Strava client secret, tokens, database passwords
+.env
+*.token.json
+
+# Raw research data: interview notes contain personal data (keep anonymised summaries only)
+research/raw/
+
+# Raw data dumps (the ETL regenerates them)
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
