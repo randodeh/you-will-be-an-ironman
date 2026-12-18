@@ -72,6 +72,6 @@ Using Newton's (2016) Project Definition template. Draft, 16/12/2026.
 - The brief requires: a database, an ETL pipeline, at least 5 data points, CRUD and analytical endpoints, a GitHub repo with a README, a 2000-word proposal and Harvard referencing
 - Individual project, £0 budget
 
-| Completed on | Completed by | Agreed by      |
-| ------------ | ------------ | -------------- |
-| 16/12/2026   | Rand Odeh    | pending review |
+| Completed on | Completed by | Agreed by                                   |
+| ------------ | ------------ | ------------------------------------------- |
+| 16/12/2026   | Rand Odeh    | Kayalvizhi Jayavel (tutor), Slack, 18/12/2026 |
