@@ -13,13 +13,17 @@ Draft, 16/12/2026.
 
 | Sprint | Dates        | What I'm doing                                                            |
 | ------ | ------------ | ------------------------------------------------------------------------- |
-| 0      | 16-20 Dec    | Project definition, repo setup, register the Strava API app, 3 interviews |
-| 1      | 21-27 Dec    | Persona, storyboard, user stories, ER diagram, PRD                        |
+| 0      | 16-20 Dec    | Project definition, repo setup, register the Strava API app, survey, 3 interviews |
+| 1      | 21-27 Dec    | Persona, storyboard, user stories, research questions, ER diagram, PRD with success criteria |
 | 2      | 28 Dec-3 Jan | ETL: Strava to MongoDB to PostgreSQL, race results, data quality checks   |
 | 3      | 4-10 Jan     | API: CRUD and analytical endpoints, Postman                               |
 | 4      | 11-17 Jan    | Tests, CI, web dashboard                                                  |
-| 5      | 18-25 Jan    | Finish the proposal and presentation                                      |
-| 6      | 26 Jan-1 Feb | Technical report, README, video, submit                                   |
+| 5      | 18-25 Jan    | Finish the proposal (sections 1-4 and 6) and presentation                 |
+| 6      | 26 Jan-1 Feb | Add section 5 (implementation) to the proposal, table linking endpoints to requirements, database export, README, video, submit |
+
+- Element 2 goes in the same document as the proposal: sections 1 Introduction, 2 Background, 3 Plan, 4 Methodology, 5 Implementation, 6 References
+- The database has to be submitted too: export Postgres and MongoDB with the GPS data removed
+- The success criteria in the PRD are what I'll check the project against at the end
 
 - "Sprint 0" is a setup sprint. It's not in the official Scrum Guide, but it's common practice
 - I'll write the proposal as I go, not all at the end
